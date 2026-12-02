@@ -42,7 +42,10 @@ struct HomeView: View {
                             keptQuestions.append(question)
                         }
                     )
+                    // On iPad a full-width card is mostly empty; keep it card-shaped and centered.
+                    .frame(maxWidth: horizontalSizeClass == .regular ? 700 : .infinity)
                     .padding(.horizontal, 20)
+                    .padding(.vertical, horizontalSizeClass == .regular ? 24 : 0)
                 }
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
@@ -218,6 +221,8 @@ struct HomeHeaderView: View {
 @MainActor
 struct HomeEmptyStateView: View {
     let onSpin: () -> Void
+    @Environment(\.horizontalSizeClass) private var sizeClass
+    private var isWide: Bool { sizeClass == .regular }
     @State private var glowPulse = false
     @State private var lineWidth: CGFloat = 0
 
@@ -229,10 +234,10 @@ struct HomeEmptyStateView: View {
                 VStack(alignment: .leading, spacing: 32) {
                     // Opening quote flourish
                     Text("\u{201C}")
-                        .font(.system(size: 90, weight: .ultraLight, design: .serif))
+                        .font(.system(size: isWide ? 140 : 90, weight: .ultraLight, design: .serif))
                         .foregroundStyle(LinearGradient.dsGoldGradient)
                         .opacity(0.5)
-                        .frame(height: 50)
+                        .frame(height: isWide ? 80 : 50)
 
                     VStack(alignment: .leading, spacing: 16) {
                         HStack(spacing: 10) {
@@ -241,20 +246,20 @@ struct HomeEmptyStateView: View {
                                 .clipShape(Capsule())
                                 .animation(.easeOut(duration: 0.7).delay(0.2), value: lineWidth)
                             Text("BEGIN HERE")
-                                .font(.dsLabel(9))
+                                .font(.dsLabel(isWide ? 13 : 9))
                                 .tracking(dsTrack(3.5))
                                 .foregroundStyle(LinearGradient.dsGoldGradient)
                         }
 
                         Text("Where would\nyou like to begin?")
-                            .font(.dsDisplay(34, weight: .light))
+                            .font(.dsDisplay(isWide ? 60 : 34, weight: .light))
                             .foregroundColor(Color.dsPrimary)
-                            .lineSpacing(8)
+                            .lineSpacing(isWide ? 12 : 8)
 
                         Text("Spin the wheel to discover a category,\nor browse all ten themes.")
-                            .font(.dsLabel(15, weight: .regular))
+                            .font(.dsLabel(isWide ? 22 : 15, weight: .regular))
                             .foregroundColor(Color.dsSecondary)
-                            .lineSpacing(6)
+                            .lineSpacing(isWide ? 9 : 6)
                     }
 
                     Button(action: { 
@@ -263,13 +268,13 @@ struct HomeEmptyStateView: View {
                     }) {
                         HStack(spacing: 10) {
                             Text("Spin the Wheel")
-                                .font(.dsDisplay(17, weight: .regular))
+                                .font(.dsDisplay(isWide ? 23 : 17, weight: .regular))
                             Image(systemName: "arrow.clockwise")
-                                .font(.system(size: 13, weight: .light))
+                                .font(.system(size: isWide ? 17 : 13, weight: .light))
                         }
                         .foregroundColor(Color.dsBackground)
-                        .padding(.horizontal, 26)
-                        .padding(.vertical, 15)
+                        .padding(.horizontal, isWide ? 36 : 26)
+                        .padding(.vertical, isWide ? 20 : 15)
                         .background(
                             ZStack {
                                 LinearGradient.dsGoldGradient
@@ -284,10 +289,13 @@ struct HomeEmptyStateView: View {
                 Spacer()
             }
             .padding(.horizontal, 36)
+            // On iPad the block sits in the middle instead of hugging the left edge.
+            .frame(maxWidth: isWide ? 760 : .infinity)
 
             Spacer()
         }
-        .onAppear { lineWidth = 24 }
+        .frame(maxWidth: .infinity)
+        .onAppear { lineWidth = isWide ? 36 : 24 }
     }
 }
 

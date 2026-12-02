@@ -131,6 +131,9 @@ struct QuestionCardView: View {
 
     @Environment(AppState.self) private var appState
     @State private var dragOffset:        CGSize      = .zero
+    @Environment(\.horizontalSizeClass) private var sizeClass
+    /// iPad and other wide layouts get larger type and more room.
+    private var isWide: Bool { sizeClass == .regular }
     @Environment(\.layoutDirection) private var layoutDirection
     @State private var swipeStatus:       SwipeStatus = .none
     @State private var favoriteAnimating: Bool        = false
@@ -188,7 +191,7 @@ struct QuestionCardView: View {
                                 .fill(question.category.accentColor)
                                 .frame(width: 5, height: 5)
                             Text(question.category.localizedName)
-                                .font(.dsLabel(9))
+                                .font(.dsLabel(isWide ? 12 : 9))
                                 .tracking(dsTrack(2.5))
                                 .foregroundColor(question.category.accentColor)
                                 .textCase(.uppercase)
@@ -198,7 +201,7 @@ struct QuestionCardView: View {
                                 .fill(question.depth.color)
                                 .frame(width: 14, height: 1.5)
                             Text(question.depth.localizedName)
-                                .font(.dsLabel(8))
+                                .font(.dsLabel(isWide ? 11 : 8))
                                 .tracking(dsTrack(2))
                                 .foregroundColor(question.depth.color.opacity(0.85))
                                 .textCase(.uppercase)
@@ -206,30 +209,30 @@ struct QuestionCardView: View {
                     }
                     Spacer()
                     Text(String(format: "%02d", number))
-                        .font(.system(size: 28, weight: .ultraLight, design: .serif))
+                        .font(.system(size: isWide ? 46 : 28, weight: .ultraLight, design: .serif))
                         .foregroundStyle(LinearGradient.dsGoldGradient)
                         .opacity(0.35)
                 }
-                .padding(.top, 22)
-                .padding(.horizontal, 22)
+                .padding(.top, isWide ? 36 : 22)
+                .padding(.horizontal, isWide ? 40 : 22)
 
                 // ── Divider ───────────────────────────────────────────────
                 LinearGradient.dsGoldGradient
                     .frame(height: 0.5)
                     .opacity(0.2)
-                    .padding(.horizontal, 22)
-                    .padding(.top, 14)
+                    .padding(.horizontal, isWide ? 40 : 22)
+                    .padding(.top, isWide ? 22 : 14)
 
                 // ── Question text ─────────────────────────────────────────
                 // Fills remaining space; font scales down if text is very long
                 Text(question.localizedText)
-                    .font(.dsDisplay(24, weight: .light))
+                    .font(.dsDisplay(isWide ? 42 : 24, weight: .light))
                     .foregroundColor(Color.dsPrimary)
-                    .lineSpacing(7)
+                    .lineSpacing(isWide ? 12 : 7)
                     .multilineTextAlignment(.leading)
                     .minimumScaleFactor(0.75)   // shrinks font rather than clipping
-                    .padding(.horizontal, 22)
-                    .padding(.top, 20)
+                    .padding(.horizontal, isWide ? 40 : 22)
+                    .padding(.top, isWide ? 34 : 20)
                     .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
 
                 // ── Bottom bar ────────────────────────────────────────────
