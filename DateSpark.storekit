@@ -1,0 +1,327 @@
+{
+  "identifier" : "B8E8A9F1",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "3.99",
+      "familyShareable" : false,
+      "internalID" : "6670912345",
+      "localizations" : [
+        {
+          "description" : "Unlock all 1000+ questions across all categories with a single lifetime purchase.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "افتح جميع الأسئلة التي يزيد عددها عن 1000+ في جميع الفئات من خلال عملية شراء واحدة مدى الحياة.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "ar_SA"
+        },
+        {
+          "description" : "একটি একক আজীবন ক্রয়ের মাধ্যমে সমস্ত বিভাগ জুড়ে সমস্ত 1000+ প্রশ্ন আনলক করুন।",
+          "displayName" : "DateSpark Premium",
+          "locale" : "bn_BD"
+        },
+        {
+          "description" : "Desbloqueja les més de 1000 preguntes de totes les categories amb una única compra de tota la vida.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "ca_ES"
+        },
+        {
+          "description" : "Odemkněte všech 1000+ otázek ve všech kategoriích jediným celoživotním nákupem.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "cs_CZ"
+        },
+        {
+          "description" : "Lås op for alle 1000+ spørgsmål på tværs af alle kategorier med et enkelt livslangt køb.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "da_DK"
+        },
+        {
+          "description" : "Schalten Sie alle über 1000 Fragen in allen Kategorien mit einem einzigen lebenslangen Kauf frei.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "de_DE"
+        },
+        {
+          "description" : "Ξεκλειδώστε και τις 1000+ ερωτήσεις σε όλες τις κατηγορίες με μία μόνο αγορά ζωής.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "el_GR"
+        },
+        {
+          "description" : "Unlock all 1000+ questions across all categories with a single lifetime purchase.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "en_AU"
+        },
+        {
+          "description" : "Unlock all 1000+ questions across all categories with a single lifetime purchase.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "en_CA"
+        },
+        {
+          "description" : "Unlock all 1000+ questions across all categories with a single lifetime purchase.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "en_GB"
+        },
+        {
+          "description" : "Desbloquee más de 1000 preguntas en todas las categorías con una única compra de por vida.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "es_ES"
+        },
+        {
+          "description" : "Desbloquee más de 1000 preguntas en todas las categorías con una única compra de por vida.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "es_MX"
+        },
+        {
+          "description" : "Avaa kaikki yli 1000 kysymystä kaikissa luokissa yhdellä elinikäisellä ostolla.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "fi_FI"
+        },
+        {
+          "description" : "Débloquez plus de 1 000 questions dans toutes les catégories avec un seul achat à vie.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "fr_FR"
+        },
+        {
+          "description" : "Déverrouillez plus de 1 000 questions dans toutes les catégories avec un seul achat à vie.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "fr_CA"
+        },
+        {
+          "description" : "એક આજીવન ખરીદી વડે તમામ શ્રેણીઓમાં તમામ 1000+ પ્રશ્નોને અનલૉક કરો.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "gu_IN"
+        },
+        {
+          "description" : "פתח את כל 1000+ השאלות בכל הקטגוריות ברכישה אחת לכל החיים.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "he_IL"
+        },
+        {
+          "description" : "एक ही आजीवन खरीदारी से सभी श्रेणियों में सभी 1000+ प्रश्नों को अनलॉक करें।",
+          "displayName" : "DateSpark Premium",
+          "locale" : "hi_IN"
+        },
+        {
+          "description" : "Otključajte svih 1000+ pitanja u svim kategorijama jednom doživotnom kupnjom.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "hr_HR"
+        },
+        {
+          "description" : "Feloldja az 1000+ kérdést minden kategóriában egyetlen életre szóló vásárlással.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "hu_HU"
+        },
+        {
+          "description" : "Buka 1000+ pertanyaan di semua kategori dengan satu pembelian seumur hidup.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "id_ID"
+        },
+        {
+          "description" : "Sblocca tutte le oltre 1000 domande in tutte le categorie con un unico acquisto a vita.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "it_IT"
+        },
+        {
+          "description" : "生涯にわたって 1 回購入するだけで、すべてのカテゴリにわたる 1000 を超える質問すべてのロックを解除できます。",
+          "displayName" : "DateSpark Premium",
+          "locale" : "ja_JP"
+        },
+        {
+          "description" : "ಒಂದೇ ಜೀವಮಾನದ ಖರೀದಿಯೊಂದಿಗೆ ಎಲ್ಲಾ ವರ್ಗಗಳಾದ್ಯಂತ ಎಲ್ಲಾ 1000+ ಪ್ರಶ್ನೆಗಳನ್ನು ಅನ್ಲಾಕ್ ಮಾಡಿ.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "kn_IN"
+        },
+        {
+          "description" : "한 번의 평생 구매로 모든 카테고리에 걸쳐 1000개 이상의 질문을 모두 잠금해제하세요.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "ko_KR"
+        },
+        {
+          "description" : "ഒരൊറ്റ ആജീവനാന്ത വാങ്ങൽ ഉപയോഗിച്ച് എല്ലാ വിഭാഗങ്ങളിലുമുള്ള എല്ലാ 1000+ ചോദ്യങ്ങളും അൺലോക്ക് ചെയ്യുക.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "ml_IN"
+        },
+        {
+          "description" : "एकाच आजीवन खरेदीसह सर्व श्रेणींमधील सर्व 1000+ प्रश्न अनलॉक करा.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "mr_IN"
+        },
+        {
+          "description" : "Buka kunci semua 1000+ soalan merentas semua kategori dengan satu pembelian seumur hidup.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "ms_MY"
+        },
+        {
+          "description" : "Lås opp alle 1000+ spørsmål på tvers av alle kategorier med ett enkelt livstidskjøp.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "nb_NO"
+        },
+        {
+          "description" : "Ontgrendel alle 1000+ vragen in alle categorieën met één levenslange aankoop.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "nl_NL"
+        },
+        {
+          "description" : "ଗୋଟିଏ ଜୀବନବ୍ୟାପୀ କ୍ରୟ ସହିତ ସମସ୍ତ ବର୍ଗରେ ସମସ୍ତ 1000+ ପ୍ରଶ୍ନକୁ ଅନଲକ୍ କରନ୍ତୁ।",
+          "displayName" : "DateSpark Premium",
+          "locale" : "or_IN"
+        },
+        {
+          "description" : "ਇੱਕ ਜੀਵਨ ਭਰ ਦੀ ਖਰੀਦ ਨਾਲ ਸਾਰੀਆਂ ਸ਼੍ਰੇਣੀਆਂ ਵਿੱਚ ਸਾਰੇ 1000+ ਸਵਾਲਾਂ ਨੂੰ ਅਨਲੌਕ ਕਰੋ।",
+          "displayName" : "DateSpark Premium",
+          "locale" : "pa_IN"
+        },
+        {
+          "description" : "Odblokuj ponad 1000 pytań we wszystkich kategoriach w ramach jednego zakupu na całe życie.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "pl_PL"
+        },
+        {
+          "description" : "Desbloqueie todas as mais de 1.000 perguntas em todas as categorias com uma única compra vitalícia.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "pt_BR"
+        },
+        {
+          "description" : "Desbloqueie todas as mais de 1.000 perguntas em todas as categorias com uma única compra vitalícia.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "pt_PT"
+        },
+        {
+          "description" : "Deblocați toate cele peste 1000 de întrebări din toate categoriile cu o singură achiziție pe viață.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "ro_RO"
+        },
+        {
+          "description" : "Разблокируйте все более 1000 вопросов по всем категориям с помощью одной пожизненной покупки.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "ru_RU"
+        },
+        {
+          "description" : "Odomknite všetkých 1000+ otázok vo všetkých kategóriách jediným celoživotným nákupom.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "sk_SK"
+        },
+        {
+          "description" : "Odklenite vseh 1000+ vprašanj v vseh kategorijah z enim doživljenjskim nakupom.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "sl_SI"
+        },
+        {
+          "description" : "Lås upp alla 1000+ frågor i alla kategorier med ett enda livstidsköp.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "sv_SE"
+        },
+        {
+          "description" : "ஒரே வாழ்நாள் கொள்முதல் மூலம் அனைத்து வகைகளிலும் உள்ள அனைத்து 1000+ கேள்விகளையும் திறக்கவும்.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "ta_IN"
+        },
+        {
+          "description" : "ఒకే జీవితకాల కొనుగోలుతో అన్ని వర్గాలలో అన్ని 1000+ ప్రశ్నలను అన్‌లాక్ చేయండి.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "te_IN"
+        },
+        {
+          "description" : "ปลดล็อกคำถามมากกว่า 1,000 ข้อในทุกหมวดหมู่ด้วยการซื้อครั้งเดียวตลอดชีพ",
+          "displayName" : "DateSpark Premium",
+          "locale" : "th_TH"
+        },
+        {
+          "description" : "Tek bir ömür boyu satın alma işlemiyle tüm kategorilerdeki 1000'den fazla sorunun tamamının kilidini açın.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "tr_TR"
+        },
+        {
+          "description" : "Розблокуйте всі понад 1000 запитань у всіх категоріях за допомогою однієї покупки на все життя.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "uk_UA"
+        },
+        {
+          "description" : "زندگی بھر کی خریداری کے ساتھ تمام زمروں میں تمام 1000+ سوالات کو غیر مقفل کریں۔",
+          "displayName" : "DateSpark Premium",
+          "locale" : "ur_PK"
+        },
+        {
+          "description" : "Mở khóa tất cả hơn 1000 câu hỏi trên tất cả các danh mục chỉ bằng một lần mua trọn đời.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "vi_VN"
+        },
+        {
+          "description" : "终身购买即可解锁所有类别的所有 1000 多个问题。",
+          "displayName" : "DateSpark Premium",
+          "locale" : "zh_CN"
+        },
+        {
+          "description" : "終身購買即可解鎖所有類別的所有 1000 多個問題。",
+          "displayName" : "DateSpark Premium",
+          "locale" : "zh_TW"
+        }
+      ],
+      "productID" : "com.datespark.premium",
+      "referenceName" : "DateSpark Premium",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Store Sync"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Subscription Status"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Manage Subscriptions Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Refund Request Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Offer Code Redeem Sheet"
+      }
+    ]
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "B8E8A9F1",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "3.99",
+      "familyShareable" : false,
+      "internalID" : "6670912345",
+      "localizations" : [
+        {
+          "description" : "Unlock all 1400+ questions across all categories with a single lifetime purchase.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "افتح جميع الأسئلة التي يزيد عددها عن 1400+ في جميع الفئات من خلال عملية شراء واحدة مدى الحياة.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "ar_SA"
+        },
+        {
+          "description" : "একটি একক আজীবন ক্রয়ের মাধ্যমে সমস্ত বিভাগ জুড়ে সমস্ত 1400+ প্রশ্ন আনলক করুন।",
+          "displayName" : "DateSpark Premium",
+          "locale" : "bn_BD"
+        },
+        {
+          "description" : "Desbloqueja les més de 1400 preguntes de totes les categories amb una única compra de tota la vida.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "ca_ES"
+        },
+        {
+          "description" : "Odemkněte všech 1400+ otázek ve všech kategoriích jediným celoživotním nákupem.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "cs_CZ"
+        },
+        {
+          "description" : "Lås op for alle 1400+ spørgsmål på tværs af alle kategorier med et enkelt livslangt køb.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "da_DK"
+        },
+        {
+          "description" : "Schalten Sie alle über 1400 Fragen in allen Kategorien mit einem einzigen Kauf auf Lebenszeit frei.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "de_DE"
+        },
+        {
+          "description" : "Ξεκλειδώστε και τις 1400+ ερωτήσεις σε όλες τις κατηγορίες με μία μόνο αγορά ζωής.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "el_GR"
+        },
+        {
+          "description" : "Unlock all 1400+ questions across all categories with a single lifetime purchase.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "en_AU"
+        },
+        {
+          "description" : "Unlock all 1400+ questions across all categories with a single lifetime purchase.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "en_CA"
+        },
+        {
+          "description" : "Unlock all 1400+ questions across all categories with a single lifetime purchase.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "en_GB"
+        },
+        {
+          "description" : "Desbloquee las más de 1400 preguntas en todas las categorías con una única compra de por vida.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "es_ES"
+        },
+        {
+          "description" : "Desbloquee las más de 1400 preguntas en todas las categorías con una única compra de por vida.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "es_MX"
+        },
+        {
+          "description" : "Avaa kaikki yli 1400 kysymystä kaikissa luokissa yhdellä elinikäisellä ostolla.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "fi_FI"
+        },
+        {
+          "description" : "Débloquez plus de 1 400 questions dans toutes les catégories avec un seul achat à vie.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "fr_FR"
+        },
+        {
+          "description" : "Déverrouillez plus de 1 400 questions dans toutes les catégories avec un seul achat à vie.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "fr_CA"
+        },
+        {
+          "description" : "એક આજીવન ખરીદી વડે તમામ શ્રેણીઓમાં તમામ 1400+ પ્રશ્નોને અનલૉક કરો.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "gu_IN"
+        },
+        {
+          "description" : "פתח את כל 1400+ השאלות בכל הקטגוריות ברכישה אחת לכל החיים.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "he_IL"
+        },
+        {
+          "description" : "एक ही आजीवन खरीदारी से सभी श्रेणियों के सभी 1400+ प्रश्नों को अनलॉक करें।",
+          "displayName" : "DateSpark Premium",
+          "locale" : "hi_IN"
+        },
+        {
+          "description" : "Otključajte svih 1400+ pitanja u svim kategorijama jednom doživotnom kupnjom.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "hr_HR"
+        },
+        {
+          "description" : "Egyetlen életre szóló vásárlással feloldhatja az összes 1400+ kérdést minden kategóriában.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "hu_HU"
+        },
+        {
+          "description" : "Buka 1400+ pertanyaan di semua kategori dengan satu pembelian seumur hidup.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "id_ID"
+        },
+        {
+          "description" : "Sblocca tutte le oltre 1400 domande in tutte le categorie con un unico acquisto a vita.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "it_IT"
+        },
+        {
+          "description" : "生涯にわたる 1 回の購入で、すべてのカテゴリにわたる 1400 以上の質問すべてのロックを解除できます。",
+          "displayName" : "DateSpark Premium",
+          "locale" : "ja_JP"
+        },
+        {
+          "description" : "ಒಂದೇ ಜೀವಮಾನದ ಖರೀದಿಯೊಂದಿಗೆ ಎಲ್ಲಾ ವರ್ಗಗಳಾದ್ಯಂತ ಎಲ್ಲಾ 1400+ ಪ್ರಶ್ನೆಗಳನ್ನು ಅನ್ಲಾಕ್ ಮಾಡಿ.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "kn_IN"
+        },
+        {
+          "description" : "한 번의 평생 구매로 모든 카테고리에 걸쳐 1400개 이상의 질문을 모두 잠금해제하세요.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "ko_KR"
+        },
+        {
+          "description" : "ഒരൊറ്റ ആജീവനാന്ത വാങ്ങൽ ഉപയോഗിച്ച് എല്ലാ വിഭാഗങ്ങളിലുമുള്ള എല്ലാ 1400+ ചോദ്യങ്ങളും അൺലോക്ക് ചെയ്യുക.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "ml_IN"
+        },
+        {
+          "description" : "एकाच आजीवन खरेदीसह सर्व श्रेणींमधील सर्व 1400+ प्रश्न अनलॉक करा.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "mr_IN"
+        },
+        {
+          "description" : "Buka kunci semua 1400+ soalan merentas semua kategori dengan satu pembelian seumur hidup.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "ms_MY"
+        },
+        {
+          "description" : "Lås opp alle 1400+ spørsmål på tvers av alle kategorier med et enkelt livstidskjøp.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "nb_NO"
+        },
+        {
+          "description" : "Ontgrendel alle 1400+ vragen in alle categorieën met één levenslange aankoop.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "nl_NL"
+        },
+        {
+          "description" : "ଗୋଟିଏ ଜୀବନବ୍ୟାପୀ କ୍ରୟ ସହିତ ସମସ୍ତ ବର୍ଗରେ ସମସ୍ତ 1400+ ପ୍ରଶ୍ନକୁ ଅନଲକ୍ କରନ୍ତୁ।",
+          "displayName" : "DateSpark Premium",
+          "locale" : "or_IN"
+        },
+        {
+          "description" : "ਇੱਕ ਜੀਵਨ ਭਰ ਦੀ ਖਰੀਦ ਨਾਲ ਸਾਰੀਆਂ ਸ਼੍ਰੇਣੀਆਂ ਵਿੱਚ ਸਾਰੇ 1400+ ਸਵਾਲਾਂ ਨੂੰ ਅਨਲੌਕ ਕਰੋ।",
+          "displayName" : "DateSpark Premium",
+          "locale" : "pa_IN"
+        },
+        {
+          "description" : "Odblokuj wszystkie ponad 1400 pytań we wszystkich kategoriach w ramach jednego zakupu na całe życie.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "pl_PL"
+        },
+        {
+          "description" : "Desbloqueie todas as mais de 1.400 perguntas em todas as categorias com uma única compra vitalícia.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "pt_BR"
+        },
+        {
+          "description" : "Desbloqueie todas as mais de 1.400 perguntas em todas as categorias com uma única compra vitalícia.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "pt_PT"
+        },
+        {
+          "description" : "Deblocați toate cele peste 1400 de întrebări din toate categoriile cu o singură achiziție pe viață.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "ro_RO"
+        },
+        {
+          "description" : "Разблокируйте все более 1400 вопросов по всем категориям с помощью одной пожизненной покупки.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "ru_RU"
+        },
+        {
+          "description" : "Odomknite všetkých 1400+ otázok vo všetkých kategóriách jediným celoživotným nákupom.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "sk_SK"
+        },
+        {
+          "description" : "Odklenite vseh 1400+ vprašanj v vseh kategorijah z enim doživljenjskim nakupom.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "sl_SI"
+        },
+        {
+          "description" : "Lås upp alla 1400+ frågor i alla kategorier med ett enda livstidsköp.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "sv_SE"
+        },
+        {
+          "description" : "ஒரே வாழ்நாள் கொள்முதல் மூலம் அனைத்து வகைகளிலும் உள்ள அனைத்து 1400+ கேள்விகளையும் திறக்கவும்.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "ta_IN"
+        },
+        {
+          "description" : "ఒకే జీవితకాల కొనుగోలుతో అన్ని వర్గాలలో మొత్తం 1400+ ప్రశ్నలను అన్‌లాక్ చేయండి.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "te_IN"
+        },
+        {
+          "description" : "ปลดล็อกคำถามมากกว่า 1,400 ข้อในทุกหมวดหมู่ด้วยการซื้อครั้งเดียวตลอดชีพ",
+          "displayName" : "DateSpark Premium",
+          "locale" : "th_TH"
+        },
+        {
+          "description" : "Tek bir ömür boyu satın alma işlemiyle tüm kategorilerdeki 1400'den fazla sorunun tamamının kilidini açın.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "tr_TR"
+        },
+        {
+          "description" : "Розблокуйте всі понад 1400 запитань у всіх категоріях за допомогою однієї покупки на все життя.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "uk_UA"
+        },
+        {
+          "description" : "زندگی بھر کی خریداری کے ساتھ تمام زمروں میں تمام 1400+ سوالات کو غیر مقفل کریں۔",
+          "displayName" : "DateSpark Premium",
+          "locale" : "ur_PK"
+        },
+        {
+          "description" : "Mở khóa tất cả hơn 1400 câu hỏi trên tất cả các danh mục chỉ bằng một lần mua trọn đời.",
+          "displayName" : "DateSpark Premium",
+          "locale" : "vi_VN"
+        },
+        {
+          "description" : "终身购买即可解锁所有类别的所有 1400 多个问题。",
+          "displayName" : "DateSpark Premium",
+          "locale" : "zh_CN"
+        },
+        {
+          "description" : "終身購買即可解鎖所有類別的所有 1400 多個問題。",
+          "displayName" : "DateSpark Premium",
+          "locale" : "zh_TW"
+        }
+      ],
+      "productID" : "com.sebastianstrus.datespark.premium",
+      "referenceName" : "DateSpark Premium",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_askToBuyEnabled" : false,
+    "_billingGracePeriodEnabled" : false,
+    "_billingIssuesEnabled" : false,
+    "_disableDialogs" : false,
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_renewalBillingIssuesEnabled" : false,
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+      {
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "enabled" : false,
+        "name" : "App Store Sync"
+      },
+      {
+        "enabled" : false,
+        "name" : "Subscription Status"
+      },
+      {
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "enabled" : false,
+        "name" : "Manage Subscriptions Sheet"
+      },
+      {
+        "enabled" : false,
+        "name" : "Refund Request Sheet"
+      },
+      {
+        "enabled" : false,
+        "name" : "Offer Code Redeem Sheet"
+      }
+    ],
+    "_timeRate" : 0
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}
